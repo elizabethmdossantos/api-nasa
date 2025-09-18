@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>NASA Picture Explorer</h1>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>NASA Astronomy Picture of the Day</h2>
+            <div class="input-group">
+                <input type="date" id="data-input" placeholder="Digite a data">
+                <button id="data-btn">Buscar</button>
+            </div><p>
+
+            <div id="data-resultado" class="resultado">
+            </div><p>
+
+            <div>
+                <button id="btn-anterior">Anterior</button>
+                <button id="btn-hoje">Hoje</button>
+                <button id="btn-proximo">Próximo</button>
+            </div><p>
+
+            <div class="dark-mode">
+                <button onclick="document.body.classList.toggle('dark-mode')">Alterar tema</button>
+            </div>
+
+        </section>
+    </main>
+
+<script src="script.js"></script>
+</body>
+</html>
